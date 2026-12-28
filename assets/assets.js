@@ -19,13 +19,9 @@ import profile_img from './profile_img.png';
 import download_icon from './download-icon.png';
 import hand_icon from './hand-icon.png';
 import header_bg_color from './header-bg-color.png';
-import moon_icon from './moon_icon.png';
-import sun_icon from './sun_icon.png';
 import arrow_icon from './arrow-icon.png';
 import arrow_icon_dark from './arrow-icon-dark.png';
-import menu_black from './menu-black.png';
 import menu_white from './menu-white.png';
-import close_black from './close-black.png';
 import close_white from './close-white.png';
 import web_icon from './web-icon.png';
 import mobile_icon from './mobile-icon.png';
@@ -58,13 +54,9 @@ export const assets = {
     download_icon,
     hand_icon,
     header_bg_color,
-    moon_icon,
-    sun_icon,
     arrow_icon,
     arrow_icon_dark,
-    menu_black,
     menu_white,
-    close_black,
     close_white,
     web_icon,
     mobile_icon,
@@ -78,34 +70,18 @@ export const assets = {
 
 export const workData = [
     {
-        title: 'Trading Platform',
-        description: 'Full Stack Project',
-        bgImage: '/investment.png',
+        title: 'DEMO.crazy',
+        date: 'September 2025',
+        url: 'https://news-app-pink-three-77.vercel.app/',
+        stack: 'Next.js · FastAPI · MongoDB · Gemini',
+        description: 'Readers can search and filter stories or personalize their feed by topic. A background pipeline collects articles from four Indian news sources. I used Gemini embeddings to group related articles into a single summary and MongoDB vector search to estimate bias.',
     },
     {
-        title: 'Simon Game',
-        description: 'Frontend Project',
-        bgImage: '/Simon.png',
-    },
-    {
-        title: 'Nike Website Clone',
-        description: 'Frontend Project',
-        bgImage: '/nike.png',
-    },
-    {
-        title: 'Tic Tac Toe',
-        description: 'Frontend Project',
-        bgImage: '/tictactoe.png',
-    },
-    {
-        title: 'Weather App',
-        description: 'Frontend Project',
-        bgImage: '/weather.png',
-    },
-    {
-        title: 'Restaurant Website',
-        description: 'Frontend Project',
-        bgImage: '/restaurant.png',
+        title: 'CraftMind.ai',
+        date: 'July 2025',
+        url: 'https://craft-mind-ai.vercel.app/',
+        stack: 'React.js · Express.js · PostgreSQL · Cloudinary',
+        description: 'I built six AI tools with Groq, ClipDrop and Cloudinary for writing articles, generating images, removing backgrounds and objects, and analyzing PDF résumés. Users sign in with Clerk and can revisit their work from a dashboard.',
     },
 ]
 
@@ -117,11 +93,15 @@ export const serviceData = [
 ]
 
 export const infoList = [
-    { icon: assets.code_icon, iconDark: assets.code_icon_dark, title: 'Skills', description: 'C++, Python, HTML, CSS, JavaScript, React Js,  NextJs, MySQL, MongoDB' },
-    { icon: assets.edu_icon, iconDark: assets.edu_icon_dark, title: 'Education', description: 'B.Tech in Electronics and Communication' },
-    { icon: assets.project_icon, iconDark: assets.project_icon_dark, title: 'Projects', description: 'Built more than 5 projects' }
+    { icon: assets.code_icon, iconDark: assets.code_icon_dark, title: 'Languages', description: 'C++, Python, JavaScript, SQL' },
+    { icon: assets.project_icon, iconDark: assets.project_icon_dark, title: 'Web & databases', description: 'HTML, CSS, React.js, Next.js, Node.js, Express.js, FastAPI, REST APIs, MongoDB, MySQL' },
+    { icon: assets.edu_icon, iconDark: assets.edu_icon_dark, title: 'CS fundamentals', description: 'Data structures and algorithms, OOP, DBMS, computer networks, operating systems' }
 ];
 
 export const toolsData = [
-    assets.vscode, assets.node, assets.mongodb, assets.figma, assets.git
+    { name: 'Visual Studio Code', icon: assets.vscode },
+    { name: 'Node.js', icon: assets.node },
+    { name: 'MongoDB', icon: assets.mongodb },
+    { name: 'Figma', icon: assets.figma },
+    { name: 'GitHub', icon: assets.git },
 ];

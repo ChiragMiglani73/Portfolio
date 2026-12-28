@@ -2,11 +2,11 @@ import React from 'react';
 import Image from 'next/image';
 import { motion } from 'motion/react';
 
-const Education = ({ isDarkMode }) => {
+const Education = () => {
   return (
     <motion.div
       id="education"
-      className={`${isDarkMode ? 'bg-dark-theme' : 'bg-gray-100 text-white'} font-sans w-full min-h-screen flex flex-col justify-center px-[12%] py-20 scroll-mt-20`}
+      className="bg-dark-theme font-sans w-full min-h-screen flex flex-col justify-center px-[12%] py-20 scroll-mt-20"
       initial={{ opacity: 0 }}
       whileInView={{ opacity: 1 }}
       transition={{ duration: 0.8 }}
@@ -19,7 +19,7 @@ const Education = ({ isDarkMode }) => {
         transition={{ duration: 0.8, delay: 0.1 }}
       >
         <motion.h4
-          className={`text-center mb-2 text-lg font-ovo ${isDarkMode ? 'text-white' : 'text-gray-800'}`}
+          className="text-center mb-2 text-lg font-ovo text-white"
           initial={{ opacity: 0 }}
           whileInView={{ opacity: 1 }}
   
@@ -28,7 +28,7 @@ const Education = ({ isDarkMode }) => {
           Academic Background
         </motion.h4>
         <motion.h2
-          className={`text-center text-5xl font-ovo mb-16 ${isDarkMode ? 'text-white' : 'text-gray-800'}`}
+          className="text-center text-5xl font-ovo mb-16 text-white"
           initial={{ scale: 0.8, opacity: 0 }}
           whileInView={{ scale: 1, opacity: 1 }}
   
@@ -46,7 +46,7 @@ const Education = ({ isDarkMode }) => {
         >
           {/* School Card */}
           <motion.div
-            className={`${isDarkMode ? 'border-white border-2 hover:shadow-white hover:-translate-y-1 duration-500 bg-dark-theme' : ''} bg-white rounded-2xl shadow-md overflow-hidden hover:shadow-black hover:-translate-y-1 duration-500`}
+            className="border-white border-2 hover:shadow-white hover:-translate-y-1 duration-500 bg-dark-theme rounded-2xl shadow-md overflow-hidden"
             whileHover={{ scale: 1.05 }}
             whileTap={{ scale: 0.95 }}
             initial={{ y: 50, opacity: 0 }}
@@ -66,7 +66,7 @@ const Education = ({ isDarkMode }) => {
             </div>
             <div className="p-6">
               <motion.h2
-                className={`text-2xl font-semibold mb-2 font-ovo ${isDarkMode ? 'text-white' : 'text-gray-800'}`}
+                className="text-2xl font-semibold mb-2 font-ovo text-white"
                 initial={{ opacity: 0 }}
                 whileInView={{ opacity: 1 }}
         
@@ -75,29 +75,29 @@ const Education = ({ isDarkMode }) => {
                 New Green Field School, New Delhi
               </motion.h2>
               <motion.p
-                className={`text-gray-600 mb-1 ${isDarkMode ? 'text-white/70' : 'text-gray-800'}`}
+                className="mb-1 text-white/70"
                 initial={{ opacity: 0 }}
                 whileInView={{ opacity: 1 }}
         
                 transition={{ duration: 0.6, delay: 0.8 }}
               >
-                10th & 12th Board: CBSE
+                CBSE Class XII · 2023 · 83.6%
               </motion.p>
               <motion.p
-                className={`text-gray-600 ${isDarkMode ? 'text-white/70' : 'text-gray-800'}`}
+                className="text-white/70"
                 initial={{ opacity: 0 }}
                 whileInView={{ opacity: 1 }}
         
                 transition={{ duration: 0.6, delay: 0.8 }}
               >
-                2023
+                CBSE Class X · 2021 · 92.6%
               </motion.p>
             </div>
           </motion.div>
 
           {/* College Card */}
           <motion.div
-            className={`${isDarkMode ? 'border-white border-2 hover:shadow-white hover:-translate-y-1 duration-500 bg-dark-theme' : ''} bg-white rounded-2xl shadow-md overflow-hidden hover:shadow-black hover:-translate-y-1 duration-500`}
+            className="border-white border-2 hover:shadow-white hover:-translate-y-1 duration-500 bg-dark-theme rounded-2xl shadow-md overflow-hidden"
             whileHover={{ scale: 1.05 }}
             whileTap={{ scale: 0.95 }}
             initial={{ y: 50, opacity: 0 }}
@@ -117,31 +117,31 @@ const Education = ({ isDarkMode }) => {
             </div>
             <div className="p-6">
               <motion.h2
-                className={`text-2xl font-semibold mb-2 font-ovo ${isDarkMode ? 'text-white' : 'text-gray-800'}`}
+                className="text-2xl font-semibold mb-2 font-ovo text-white"
                 initial={{ opacity: 0 }}
                 whileInView={{ opacity: 1 }}
         
                 transition={{ duration: 0.6, delay: 0.8 }}
               >
-                NSUT, Delhi
+                Netaji Subhas University of Technology, Delhi
               </motion.h2>
               <motion.p
-                className={`text-gray-600 mb-1 ${isDarkMode ? 'text-white/70' : 'text-gray-800'}`}
+                className="mb-1 text-white/70"
                 initial={{ opacity: 0 }}
                 whileInView={{ opacity: 1 }}
         
                 transition={{ duration: 0.6, delay: 0.8}}
               >
-                Degree: B.Tech in Electronics and Communication with AI and ML
+                B.Tech in Electronics and Communication Engineering
               </motion.p>
               <motion.p
-                className={`text-gray-600 ${isDarkMode ? 'text-white/70' : 'text-gray-800'}`}
+                className="text-white/70"
                 initial={{ opacity: 0 }}
                 whileInView={{ opacity: 1 }}
         
                 transition={{ duration: 0.6, delay: 0.8}}
               >
-                2023-2027 (Pursuing)
+                Expected graduation in 2027 · CGPA 8.26
               </motion.p>
             </div>
           </motion.div>

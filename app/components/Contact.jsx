@@ -3,7 +3,7 @@ import React, { useState } from 'react'
 import Image from 'next/image'
 import { motion } from 'motion/react'
 
-const Contact = ({isDarkMode}) => {
+const Contact = () => {
     const [result, setResult]=useState("");
 
     const onSubmit = async (event) => {
@@ -34,7 +34,7 @@ const Contact = ({isDarkMode}) => {
     initial={{opacity:0}}
     whileInView={{opacity:1}}
     transition={{duration:1}}
-     id='contact' className={`w-full px-[12%] py-10 scroll-mt-20 bg-[url("/footer-bg-color.png")] bg-no-repeat bg-center bg-[length:90%_auto] ${isDarkMode ? 'bg-none' : ''}`}>
+     id='contact' className="w-full px-[12%] py-10 scroll-mt-20 bg-none">
       <motion.h4
        initial={{y:-20,opacity:0}}
        whileInView={{y:0,opacity:1}}
@@ -61,22 +61,22 @@ const Contact = ({isDarkMode}) => {
              initial={{x:-50,opacity:0}}
              whileInView={{x:0,opacity:1}}
              transition={{duration:0.6,delay:0.8}}
-             type='text' placeholder='Enter your name' required className={`p-3 outline-none border border-gray-300 rounded-lg hover:border-gray-500 focus:border-gray-700 transition-colors duration-300 ${isDarkMode ? 'bg-[#2a004a]/30 border-white/90 ' : 'bg-white'}`} name='name'/>
+             type='text' placeholder='Enter your name' required className="p-3 outline-none border border-white/40 rounded-lg hover:border-white/70 focus:border-violet-300 transition-colors duration-300 bg-[#2a004a]/30" name='name'/>
             <motion.input
              initial={{x:50,opacity:0}}
              whileInView={{x:0,opacity:1}}
              transition={{duration:0.6,delay:0.9}}
-             type='email' placeholder='Enter your email' required className={`p-3 outline-none border border-gray-300 rounded-lg hover:border-gray-500 focus:border-gray-700 transition-colors duration-300 ${isDarkMode ? 'bg-[#2a004a]/30 border-white/90 ' : 'bg-white'}`} name='email'/>
+             type='email' placeholder='Enter your email' required className="p-3 outline-none border border-white/40 rounded-lg hover:border-white/70 focus:border-violet-300 transition-colors duration-300 bg-[#2a004a]/30" name='email'/>
         </div>
         <motion.textarea
          initial={{y:100,opacity:0}}
          whileInView={{y:0,opacity:1}}
          transition={{duration:0.6,delay:1}}
-         rows='6' placeholder='Enter your message' required className={`w-full p-4 outline-none border border-gray-300 rounded-lg hover:border-gray-500 focus:border-gray-700 transition-colors duration-300 ${isDarkMode ? 'bg-[#2a004a]/30 border-white/90 ' : 'bg-white'}`} name='message'></motion.textarea>
+         rows='6' placeholder='Enter your message' required className="w-full p-4 outline-none border border-white/40 rounded-lg hover:border-white/70 focus:border-violet-300 transition-colors duration-300 bg-[#2a004a]/30" name='message'></motion.textarea>
         <motion.button
          whileHover={{scale:1.05}}
          transition={{duration:0.3}}
-         type='submit' className={`py-3 px-8 mt-4 w-max flex items-center justify-between gap-2 bg-black/80 text-white rounded-full mx-auto cursor-pointer ${isDarkMode ? 'bg-transparent border-[0.5px] hover:bg-[#2a004a] duration-500' : ' hover:bg-black duration-500'}`}>Submit now <Image src={assets.right_arrow_white} alt='' className='w-4'/></motion.button>
+         type='submit' className="py-3 px-8 mt-4 w-max flex items-center justify-between gap-2 text-white rounded-full mx-auto cursor-pointer bg-transparent border-[0.5px] hover:bg-[#2a004a] duration-500">Submit now <Image src={assets.right_arrow_white} alt='' className='w-4'/></motion.button>
         <p className='mt-4'>{result}</p>
       </motion.form>
     </motion.div>

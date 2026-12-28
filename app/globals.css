@@ -1,0 +1,28 @@
+@import "tailwindcss";
+
+:root {
+  color-scheme: dark;
+  --dark-theme: #11001f;
+  --font-outfit: 'Outfit', sans-serif;
+  --font-ovo: 'Ovo', serif;
+  background-color: var(--dark-theme);
+  color: #fff;
+}
+
+@layer utilities {
+  .font-outfit {
+    font-family: var(--font-outfit);
+  }
+
+  .font-ovo {
+    font-family: var(--font-ovo);
+  }
+
+  .bg-dark-theme {
+    background-color: var(--dark-theme);
+  }
+
+  .hover\:shadow-white:hover {
+    box-shadow: 4px 4px 0 #fff;
+  }
+}
